@@ -12,3 +12,110 @@
 .site-footer{padding:27px 0;color:rgba(255,255,255,.65);background:#09231c;font-size:.8rem}.footer-brand{color:#fff;font-size:1.3rem;font-weight:800}.footer-brand i{color:var(--gold)}.site-footer p{color:rgba(255,255,255,.65)}
 @media(max-width:991.98px){.navbar-collapse{padding:15px 0 8px}.navbar-nav{align-items:flex-start!important}.nav-cta{margin-top:8px}.home-hero,.hero-inner .row{min-height:720px}.section-padding{padding:70px 0}}
 @media(max-width:575.98px){.home-hero,.hero-inner .row{min-height:690px}.home-hero h1,.page-hero h1{font-size:clamp(2.7rem,13vw,4rem)}.hero-description{font-size:.96rem}.home-hero .btn{width:100%}.section-padding{padding:60px 0}.home-card{height:250px}.page-hero{padding:75px 0}.form-panel{padding:22px}.about-image{height:310px}.site-footer{text-align:center}}
+/* Destinations page — sirf extra styles, base sab ../css/style.css se aata hai */
+
+/* ---------- Filter toolbar ---------- */
+.filter-toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  margin-bottom:18px;
+}
+.filter-buttons{display:flex;flex-wrap:wrap;gap:8px}
+
+.filter-btn{
+  background:#fff;
+  border:1px solid #dce3dc;
+  border-radius:999px;
+  color:var(--forest);
+  cursor:pointer;
+  font-family:inherit;
+  font-size:.8rem;
+  font-weight:700;
+  letter-spacing:.4px;
+  padding:9px 20px;
+  transition:.2s;
+}
+.filter-btn:hover{border-color:var(--gold);color:var(--forest-dark);transform:translateY(-1px)}
+.filter-btn.active{background:var(--forest);border-color:var(--forest);color:var(--gold)}
+.filter-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ---------- Search ---------- */
+.search-box i{pointer-events:none;top:14px}
+.search-box input{
+  min-height:46px;
+  padding-left:40px;
+  border-radius:999px;
+  border-color:#dce3dc;
+  background:#fff;
+}
+.search-box input:focus{border-color:var(--forest);box-shadow:0 0 0 .2rem rgba(23,76,60,.12)}
+
+/* ---------- Result note ---------- */
+.results-note{
+  margin:0 0 26px;
+  color:var(--muted);
+  font-size:.85rem;
+  font-weight:600;
+}
+
+/* ---------- Cards (shared .destination-card ko flex kiya) ---------- */
+.destination-card{display:flex;flex-direction:column}
+.destination-card>img{transition:transform .45s ease}
+.destination-card:hover>img{transform:scale(1.05)}
+
+.destination-info{display:flex;flex-direction:column;flex:1}
+.destination-info h3{line-height:1.3}
+
+.destination-meta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:auto;
+  padding-top:16px;
+  border-top:1px solid #edf1eb;
+}
+.destination-price{
+  color:#a17b3c;
+  font-size:1.05rem;
+  font-weight:800;
+  line-height:1.2;
+}
+.destination-price small{
+  display:block;
+  margin-bottom:2px;
+  color:var(--muted);
+  font-size:.6rem;
+  font-weight:700;
+  letter-spacing:1.2px;
+}
+.destination-meta .btn-gold{padding:9px 16px;font-size:.8rem;white-space:nowrap}
+
+/* ---------- Empty state ---------- */
+.empty-state{display:none;padding:70px 20px;text-align:center;color:var(--muted)}
+.empty-state.show{display:block}
+.empty-state i{display:block;margin-bottom:14px;color:var(--gold);font-size:2rem}
+.empty-state h3{
+  margin-bottom:8px;
+  color:var(--forest-dark);
+  font-family:"Playfair Display",serif;
+  font-weight:700;
+}
+.empty-state p{margin:0;font-size:.92rem}
+
+/* ---------- Responsive ---------- */
+@media (max-width:767.98px){
+  .filter-toolbar{flex-direction:column;align-items:stretch}
+  .filter-buttons{justify-content:center}
+  .search-box{width:100%}
+}
+
+@media (max-width:575.98px){
+  .filter-btn{flex:1 1 auto;text-align:center;padding:9px 14px}
+  .destination-meta{flex-wrap:wrap}
+  .destination-meta .btn-gold{width:100%;text-align:center}
+  .results-note{text-align:center}
+}
