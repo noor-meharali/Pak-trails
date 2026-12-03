@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en" class="site-html">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Book your trip to the most beautiful places of Pakistan with Pak Trail." />
+  <title>Book Your Trip Pak Trail</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body class="site-body">
+  <nav class="navbar navbar-expand-lg navbar-dark pak-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html"><span class="brand-mark"><i
+            class="bi bi-compass-fill"></i></span><span>pak<span class="brand-light">trail</span><small
+            class="brand-tagline">DISCOVER PAKISTAN</small></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="booking.html">Book Now</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-gold nav-cta" href="plan-trip.html">Plan a Trip <i
+                class="bi bi-arrow-up-right ms-1"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <header class="page-hero booking-hero">
+      <div class="container">
+        <span class="eyebrow"><span class="eyebrow-line"></span> BOOK YOUR SEAT</span>
+        <h1 class="hero-title">Book your trip,<br /><em class="accent">pack your bags.</em></h1>
+        <p class="hero-text">Fill in your details, choose your date and we will get your tickets ready.</p>
+      </div>
+    </header>
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-8">
+            <div class="form-panel">
+              <span class="section-kicker">BOOKING FORM</span>
+              <h2 class="section-title">Your travel <em class="accent">details.</em></h2>
+
+              <form id="bookingForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-12">
+                    <p class="form-group-title">PERSONAL DETAILS</p>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="bookName">Full Name</label>
+                    <input class="form-control" type="text" id="bookName" placeholder="e.g. Noor" minlength="3"
+                      required />
+                    <div class="invalid-feedback">Please enter your full name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="bookEmail">Email</label>
+                    <input class="form-control" type="email" id="bookEmail" placeholder="name@example.com" required />
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="bookPhone">Phone Number</label>
+                    <input class="form-control" type="tel" id="bookPhone" placeholder="03001234567" pattern="03[0-9]{9}"
+                      maxlength="11" required />
+                    <div class="invalid-feedback">Enter an 11 digit number starting with 03.</div>
+                  </div>
+
+                  <div class="col-md-3">
+                    <label class="form-label" for="bookAge">Age</label>
+                    <input class="form-control" type="number" id="bookAge" min="18" max="100" placeholder="18+"
+                      required />
+                    <div class="invalid-feedback">Age must be 18 or more.</div>
+                  </div>
+
+                  <div class="col-md-3">
+                    <label class="form-label" for="bookGender">Gender</label>
+                    <select class="form-select" id="bookGender" required>
+                      <option value="">Select</option>
+                      <option>Male</option>
+                      <option>Female</option>
+                      <option>Other</option>
+                    </select>
+                    <div class="invalid-feedback">Please select.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="bookCnic">CNIC Number</label>
+                    <input class="form-control" type="text" id="bookCnic" placeholder="12345-1234567-1"
+                      pattern="[0-9]{5}-[0-9]{7}-[0-9]" maxlength="15" required />
+                    <div class="form-hint">Write it with dashes: 12345-1234567-1</div>
+                    <div class="invalid-feedback">Please enter a valid CNIC like 12345-1234567-1.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="bookCity">Departure City</label>
+                    <input class="form-control" type="text" id="bookCity" placeholder="e.g. Islamabad" required />
+                    <div class="invalid-feedback">Please enter the city you will start from.</div>
+                  </div>
+
+                  <!-- Trip details -->
+                  <div class="col-12">
+                    <p class="form-group-title mt-3">TRIP DETAILS</p>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="bookDestination">Destination</label>
+                    <select class="form-select" id="bookDestination" required>
+                      <option value="">Choose destination</option>
+                      <option value="Hunza Valley">Hunza Valley</option>
+                      <option value="Swat Valley">Swat Valley</option>
+                      <option value="Skardu">Skardu</option>
+                      <option value="Murree">Murree</option>
+                      <option value="Lahore">Lahore</option>
+                      <option value="Thar Desert">Thar Desert</option>
+                    </select>
+                    <div class="invalid-feedback">Please choose a destination.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="bookDate">Travel Date</label>
+                    <input class="form-control" type="date" id="bookDate" required />
+                    <div class="invalid-feedback">Please choose a travel date.</div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <label class="form-label" for="bookDays">Trip Duration</label>
+                    <select class="form-select" id="bookDays" required>
+                      <option value="2">2 days</option>
+                      <option value="3" selected>3 days</option>
+                      <option value="5">5 days</option>
+                      <option value="7">7 days</option>
+                      <option value="10">10 days</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-4">
+                    <label class="form-label" for="bookTravellers">Number of Travellers</label>
+                    <input class="form-control" type="number" id="bookTravellers" min="1" max="20" value="1" required />
+                    <div class="invalid-feedback">Enter 1 to 20 travellers.</div>
+                  </div>
+
+                  <div class="col-md-4">
+                    <label class="form-label" for="bookTransport">Transport</label>
+                    <select class="form-select" id="bookTransport" required>
+                      <option>Bus</option>
+                      <option>Private Van</option>
+                      <option>Private Car</option>
+                      <option>Flight</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <p class="form-group-title mt-3">EMERGENCY CONTACT</p>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="emergencyName">Contact Person Name</label>
+                    <input class="form-control" type="text" id="emergencyName" placeholder="e.g. Ahmed Ali" required />
+                    <div class="invalid-feedback">Please enter a name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label" for="emergencyPhone">Contact Person Phone</label>
+                    <input class="form-control" type="tel" id="emergencyPhone" placeholder="03001234567"
+                      pattern="03[0-9]{9}" maxlength="11" required />
+                    <div class="invalid-feedback">Enter an 11 digit number starting with 03.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="bookNotes">Special Requests (optional)</label>
+                    <textarea class="form-control" id="bookNotes" rows="3"
+                      placeholder="Seat choice, food preference, anything we should know?"></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="bookTerms" required />
+                      <label class="form-check-label" for="bookTerms">I confirm that the details above are
+                        correct.</label>
+                      <div class="invalid-feedback">Please tick this box to continue.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <button class="btn btn-book btn-lg w-100" type="submit">
+                      Confirm Booking <i class="bi bi-check2-circle ms-2"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="tip-box">
+              <i class="bi bi-card-text tip-icon"></i>
+              <div>
+                <strong>Carry your CNIC</strong>
+                <p class="tip-text">
+                  Keep your original CNIC with you. It is needed at checkpoints and hotel check-in.
+                </p>
+              </div>
+            </div>
+            <div class="tip-box mt-4">
+              <i class="bi bi-cloud-sun tip-icon"></i>
+              <div>
+                <strong>Check the weather</strong>
+                <p class="tip-text">
+                  Roads in the northern areas can close in bad weather, so check before you leave.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="modalHeading" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content booking-modal">
+          <div class="booking-modal-top">
+            <i class="bi bi-patch-check-fill booking-modal-icon"></i>
+            <h2 class="booking-modal-heading" id="modalHeading">Your tickets are booked!</h2>
+          </div>
+          <div class="modal-body p-4">
+            <p class="booking-modal-text" id="modalMessage"></p>
+            <div class="booking-summary" id="modalSummary"></div>
+          </div>
+          <div class="modal-footer border-0 pt-0 px-4 pb-4">
+            <a href="../index.html" class="btn btn-gold">Back to Home</a>
+            <button type="button" class="btn btn-book" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <a class="footer-brand" href="../index.html"><i class="bi bi-compass-fill me-2 footer-icon"></i>paktrail</a>
+      <p class="mb-0 footer-text">Discover Pakistan, one journey at a time.</p>
+      <span>© <span class="current-year"></span> Pak Trail</span>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="../js/script.js" defer></script>
+</body>
+
+</html>
